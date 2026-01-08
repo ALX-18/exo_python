@@ -1,0 +1,35 @@
+id_client,nom,prenom,age,date_inscription,montant_total_eur,actif,derniere_connexion,newsletter_ok
+1,Dupont,Alice,29,2023-01-15,1234.5,True,2024-11-03 08:15:00,True
+2,Martin,Paul,,2022-02-15,99.9,False,2024-10-01 21:03:00,False
+3,Durand,Sophie,35,2022-07-01,,True,,True
+4,Nguyen,Minh,,2021-12-05,1234.5,False,2023-06-10 09:00:00,
+5,Moreau,Luc,42,2020-03-05,0.0,True,2024-01-01 00:00:00,True
+6,Garcia,Elena,,2020-11-30,2500.0,True,,False
+7,Bernard,Hugo,27,2023-09-10,75.5,False,2023-09-11 18:30:00,False
+8,Rossi,Chiara,31,2022-04-01,,True,2024-05-20 12:00:00,True
+9,Lefevre,Emma,,2019-01-20,12.0,False,,False
+10,Petit,Thomas,33,2023-03-15,8765.43,True,2025-01-01 10:10:00,True
+11,Petit,Thomas,33,2023-03-15,8765.43,True,2025-01-01 10:10:00,True
+12,O'Neil,Sean,28,2024-02-29,1234.0,True,2024-12-01 12:34:00,True
+14,Müller,Anna,,2023-02-01,99.99,False,2023-02-01 08:00:00,False
+15,Smith,John,,2023-01-13,12.34,,2024-07-07 07:07:00,True
+16,Lopez,Carlos,,2020-02-03,1000.0,True,,True
+17,Kowalski,Ewa,,2018-05-05,,False,2019-05-05 05:05:00,False
+18,Chen,Wei,29,2021-11-30,,True,2021-12-01 00:00:00,True
+19,Ivanov,Sergey,44,2020-01-01,0.0,False,2020-01-02 10:00:00,True
+20,,Marie,,,,True,,False
+21,D'Amico,Luigi,33,2022-02-28,12345.67,True,2022-03-01 09:09:00,False
+23,Dupont,Alice,,2023-01-15,1234.5,True,2024-11-03 08:15:00,True
+24,Ndiaye,Awa,27,2021-06-15,75.0,True,2021-06-16 10:10:00,True
+25,Hernández,José,,2019-07-01,,False,,False
+26,Lefevre,Emma,,2019-01-20,12.0,False,,False
+29,,Jean,,2022-05-05,0.0,True,2022-05-06 06:06:00,False
+30,Öztürk,Ahmet,,2020-10-10,9999999.99,True,2020-10-11 11:11:00,True
+31,Sato,Yuki,,2021-01-01,,False,,
+32,Smith,John,35,2023-01-01,12.34,True,2023-01-02 02:02:00,True
+33,Smith,John,35,2023-01-01,12.34,True,2023-01-02 02:02:00,True
+34,Dupont,Alice,29,2023-01-15,1234.5,True,2024-11-03 08:15:00,True
+35,García,Eléna,,2022-02-02,100.0,True,2022-02-03 03:03:00,True
+37,Zhang,Li,30,2021-06-01,500.0,False,2021-06-02 12:00:00,False
+39,Doe,Jane,,,12.0,True,2020-03-01 01:01:00,True
+40,Petit,Thomas,33,2023-03-15,8765.43,True,2025-01-01 10:10:00,True
